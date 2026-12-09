@@ -25,10 +25,10 @@
 <div align="center">
 
 <a href="https://committers.top/philippines" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/Top%2010-Philippines%20committer-ffffff?style=flat-square&logo=github&logoColor=white&labelColor=000000" alt="Top 10 committer in the Philippines on committers.top" />
+  <img src="https://img.shields.io/badge/Top%2011-Philippines%20committer-ffffff?style=flat-square&logo=github&logoColor=white&labelColor=000000" alt="Top 11 committer in the Philippines on committers.top" />
 </a>
 
-<sub>Ranked <b>#10 in the Philippines by commits</b> on <a href="https://committers.top/philippines">committers.top</a> (December 2026)</sub>
+<sub>Ranked <b>#11 in the Philippines by commits</b> on <a href="https://committers.top/philippines">committers.top</a> (December 2026)</sub>
 
 </div>
 
