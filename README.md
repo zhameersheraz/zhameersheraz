@@ -97,7 +97,7 @@
     </td>
     <td align="center" width="100">
       <a href="https://z.ai" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/thesvg-color/zhipu.svg" width="48" height="48" alt="GLM" />
+        <img src="https://api.iconify.design/logos/z-ai.svg" width="48" height="48" alt="GLM" />
       </a>
       <br><b>GLM</b>
     </td>
