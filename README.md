@@ -85,7 +85,10 @@
     </td>
     <td align="center" width="100">
       <a href="https://chatgpt.com" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/openai.svg?color=%23FFFFFF" />
+          <img src="https://api.iconify.design/simple-icons/openai.svg?color=%23000000" width="48" height="48" alt="ChatGPT" />
+        </picture>
       </a>
       <br><b>ChatGPT</b>
     </td>
