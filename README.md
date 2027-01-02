@@ -42,28 +42,28 @@
   <tr>
     <td align="center" width="180">
       <a href="https://www.credly.com/badges/e5dbf342-8980-467a-b74a-46c74104028b" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/cisco/8B8B8B" width="32" height="32" alt="Cisco" />
+        <img src="https://cdn.simpleicons.org/cisco" width="32" height="32" alt="Cisco" />
       </a>
       <br><b>Introduction to Cybersecurity</b>
       <br><sub>Cisco · Jul 2026</sub>
     </td>
     <td align="center" width="180">
       <a href="https://www.credly.com/badges/8c8562b2-8d2e-4dac-a4c5-2aa0961d7cf4" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/cisco/8B8B8B" width="32" height="32" alt="Cisco" />
+        <img src="https://cdn.simpleicons.org/cisco" width="32" height="32" alt="Cisco" />
       </a>
       <br><b>Ethical Hacker</b>
       <br><sub>Cisco · Jul 2026</sub>
     </td>
     <td align="center" width="180">
       <a href="https://www.credly.com/badges/a3e8e7f1-a9a9-425d-8509-c1dac21a7ebf" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/cisco/8B8B8B" width="32" height="32" alt="Cisco" />
+        <img src="https://cdn.simpleicons.org/cisco" width="32" height="32" alt="Cisco" />
       </a>
       <br><b>Introduction to Modern AI</b>
       <br><sub>Cisco · Aug 2026</sub>
     </td>
     <td align="center" width="180">
       <a href="https://www.credly.com/badges/1a2a876f-c20f-46f4-a2bf-1646ea55f1dc" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/simple-icons/ibm.svg?color=%238B8B8B" width="32" height="32" alt="IBM" />
+        <img src="https://api.iconify.design/simple-icons/ibm.svg?color=%230F62FE" width="32" height="32" alt="IBM" />
       </a>
       <br><b>AI Fundamentals</b>
       <br><sub>IBM · Aug 2026</sub>
@@ -79,63 +79,66 @@
   <tr>
     <td align="center" width="100">
       <a href="https://claude.ai" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/claude/8B8B8B" width="48" height="48" alt="Claude" />
+        <img src="https://cdn.simpleicons.org/claude" width="48" height="48" alt="Claude" />
       </a>
       <br><b>Claude</b>
     </td>
     <td align="center" width="100">
       <a href="https://chatgpt.com" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/simple-icons/openai.svg?color=%238B8B8B" width="48" height="48" alt="ChatGPT" />
+        <img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F" width="48" height="48" alt="ChatGPT" />
       </a>
       <br><b>ChatGPT</b>
     </td>
     <td align="center" width="100">
-      <a href="https://openai.com/codex/" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/thesvg/codex-openai.svg?color=%238B8B8B" width="48" height="48" alt="Codex" />
-      </a>
-      <br><b>Codex</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://gemini.google.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/googlegemini/8B8B8B" width="48" height="48" alt="Gemini" />
-      </a>
-      <br><b>Gemini</b>
-    </td>
-    <td align="center" width="100">
       <a href="https://antigravity.google" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/thesvg/antigravity-google.svg?color=%238B8B8B" width="48" height="48" alt="Antigravity" />
+        <img src="https://api.iconify.design/logos/antigravity.svg" width="48" height="48" alt="Antigravity" />
       </a>
       <br><b>Antigravity</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://z.ai" target="_blank" rel="noreferrer">
+        <img src="https://api.iconify.design/thesvg-color/zhipu.svg" width="48" height="48" alt="GLM" />
+      </a>
+      <br><b>GLM</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://chat.qwen.ai" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/qwen" width="48" height="48" alt="Qwen" />
+      </a>
+      <br><b>Qwen</b>
     </td>
   </tr>
   <tr>
     <td align="center" width="100">
       <a href="https://www.deepseek.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/deepseek/8B8B8B" width="48" height="48" alt="DeepSeek" />
+        <img src="https://cdn.simpleicons.org/deepseek" width="48" height="48" alt="DeepSeek" />
       </a>
       <br><b>DeepSeek</b>
     </td>
     <td align="center" width="100">
       <a href="https://groq.com" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/devicon-plain/groq.svg?color=%238B8B8B" width="48" height="48" alt="Groq" />
+        <img src="https://api.iconify.design/logos/groq.svg" width="48" height="48" alt="Groq" />
       </a>
       <br><b>Groq</b>
     </td>
     <td align="center" width="100">
       <a href="https://ollama.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/ollama/8B8B8B" width="48" height="48" alt="Ollama" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/FFFFFF" />
+          <img src="https://cdn.simpleicons.org/ollama/000000" width="48" height="48" alt="Ollama" />
+        </picture>
       </a>
       <br><b>Ollama</b>
     </td>
     <td align="center" width="100">
       <a href="https://huggingface.co" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/huggingface/8B8B8B" width="48" height="48" alt="Hugging Face" />
+        <img src="https://cdn.simpleicons.org/huggingface" width="48" height="48" alt="Hugging Face" />
       </a>
       <br><b>Hugging Face</b>
     </td>
     <td align="center" width="100">
       <a href="https://www.python.org" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/python/8B8B8B" width="48" height="48" alt="Python" />
+        <img src="https://api.iconify.design/logos/python.svg" width="48" height="48" alt="Python" />
       </a>
       <br><b>Python</b>
     </td>
@@ -143,31 +146,31 @@
   <tr>
     <td align="center" width="100">
       <a href="https://www.kali.org" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/kalilinux/8B8B8B" width="48" height="48" alt="Kali" />
+        <img src="https://cdn.simpleicons.org/kalilinux" width="48" height="48" alt="Kali" />
       </a>
       <br><b>Kali</b>
     </td>
     <td align="center" width="100">
       <a href="https://portswigger.net/burp" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/burpsuite/8B8B8B" width="48" height="48" alt="Burp Suite" />
+        <img src="https://cdn.simpleicons.org/burpsuite" width="48" height="48" alt="Burp Suite" />
       </a>
       <br><b>Burp Suite</b>
     </td>
     <td align="center" width="100">
       <a href="https://ghidra-sre.org" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/devicon-plain/ghidra.svg?color=%238B8B8B" width="48" height="48" alt="Ghidra" />
+        <img src="https://api.iconify.design/devicon/ghidra.svg" width="48" height="48" alt="Ghidra" />
       </a>
       <br><b>Ghidra</b>
     </td>
     <td align="center" width="100">
       <a href="https://www.wireshark.org" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/wireshark/8B8B8B" width="48" height="48" alt="Wireshark" />
+        <img src="https://cdn.simpleicons.org/wireshark" width="48" height="48" alt="Wireshark" />
       </a>
       <br><b>Wireshark</b>
     </td>
     <td align="center" width="100">
       <a href="https://www.linux.org" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/linux/8B8B8B" width="48" height="48" alt="Linux" />
+        <img src="https://api.iconify.design/logos/linux-tux.svg" width="48" height="48" alt="Linux" />
       </a>
       <br><b>Linux</b>
     </td>
@@ -178,8 +181,8 @@
 
 ## <img src="https://api.iconify.design/lucide/mail.svg?color=%238B8B8B" width="18" height="18" style="vertical-align:middle"/> Connect
 
-<a href="https://github.com/zhameersheraz"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://linkedin.com/in/zhameersheraz"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.facebook.com/zhameersheraz"><img src="https://img.shields.io/badge/Facebook-0A0A0A?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
-<a href="mailto:zhameersheraztampugao@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://zhameer.tampugao.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"></a>
+<a href="https://github.com/zhameersheraz"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://linkedin.com/in/zhameersheraz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.facebook.com/zhameersheraz"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="mailto:zhameersheraztampugao@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://zhameer.tampugao.workers.dev"><img src="https://img.shields.io/badge/Portfolio-F6821F?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"></a>
