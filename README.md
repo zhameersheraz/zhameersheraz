@@ -78,10 +78,60 @@
 <table align="center">
   <tr>
     <td align="center" width="100">
-      <a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/mdi/language-java.svg?color=%238B8B8B" width="48" height="48" alt="Java" />
+      <a href="https://claude.ai" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/claude/8B8B8B" width="48" height="48" alt="Claude" />
       </a>
-      <br><b>Java</b>
+      <br><b>Claude</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://chatgpt.com" target="_blank" rel="noreferrer">
+        <img src="https://api.iconify.design/simple-icons/openai.svg?color=%238B8B8B" width="48" height="48" alt="ChatGPT" />
+      </a>
+      <br><b>ChatGPT</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://openai.com/codex/" target="_blank" rel="noreferrer">
+        <img src="https://api.iconify.design/thesvg/codex-openai.svg?color=%238B8B8B" width="48" height="48" alt="Codex" />
+      </a>
+      <br><b>Codex</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://gemini.google.com" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/googlegemini/8B8B8B" width="48" height="48" alt="Gemini" />
+      </a>
+      <br><b>Gemini</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://antigravity.google" target="_blank" rel="noreferrer">
+        <img src="https://api.iconify.design/thesvg/antigravity-google.svg?color=%238B8B8B" width="48" height="48" alt="Antigravity" />
+      </a>
+      <br><b>Antigravity</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://www.deepseek.com" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/deepseek/8B8B8B" width="48" height="48" alt="DeepSeek" />
+      </a>
+      <br><b>DeepSeek</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://groq.com" target="_blank" rel="noreferrer">
+        <img src="https://api.iconify.design/devicon-plain/groq.svg?color=%238B8B8B" width="48" height="48" alt="Groq" />
+      </a>
+      <br><b>Groq</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://ollama.com" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/ollama/8B8B8B" width="48" height="48" alt="Ollama" />
+      </a>
+      <br><b>Ollama</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://huggingface.co" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/huggingface/8B8B8B" width="48" height="48" alt="Hugging Face" />
+      </a>
+      <br><b>Hugging Face</b>
     </td>
     <td align="center" width="100">
       <a href="https://www.python.org" target="_blank" rel="noreferrer">
@@ -89,64 +139,8 @@
       </a>
       <br><b>Python</b>
     </td>
-    <td align="center" width="100">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/javascript/8B8B8B" width="48" height="48" alt="JavaScript" />
-      </a>
-      <br><b>JavaScript</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://www.typescriptlang.org" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/typescript/8B8B8B" width="48" height="48" alt="TypeScript" />
-      </a>
-      <br><b>TypeScript</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://www.php.net" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/php/8B8B8B" width="48" height="48" alt="PHP" />
-      </a>
-      <br><b>PHP</b>
-    </td>
   </tr>
   <tr>
-    <td align="center" width="100">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/html5/8B8B8B" width="48" height="48" alt="HTML5" />
-      </a>
-      <br><b>HTML5</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/css/8B8B8B" width="48" height="48" alt="CSS3" />
-      </a>
-      <br><b>CSS3</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://code.visualstudio.com" target="_blank" rel="noreferrer">
-        <img src="https://api.iconify.design/mdi/microsoft-visual-studio-code.svg?color=%238B8B8B" width="48" height="48" alt="VS Code" />
-      </a>
-      <br><b>VS Code</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/intellijidea/8B8B8B" width="48" height="48" alt="IntelliJ" />
-      </a>
-      <br><b>IntelliJ</b>
-    </td>
-    <td align="center" width="100">
-      <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/androidstudio/8B8B8B" width="48" height="48" alt="Android Studio" />
-      </a>
-      <br><b>Android Studio</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="100">
-      <a href="https://www.linux.org" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/linux/8B8B8B" width="48" height="48" alt="Linux" />
-      </a>
-      <br><b>Linux</b>
-    </td>
     <td align="center" width="100">
       <a href="https://www.kali.org" target="_blank" rel="noreferrer">
         <img src="https://cdn.simpleicons.org/kalilinux/8B8B8B" width="48" height="48" alt="Kali" />
@@ -154,22 +148,28 @@
       <br><b>Kali</b>
     </td>
     <td align="center" width="100">
-      <a href="https://ubuntu.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/ubuntu/8B8B8B" width="48" height="48" alt="Ubuntu" />
+      <a href="https://portswigger.net/burp" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/burpsuite/8B8B8B" width="48" height="48" alt="Burp Suite" />
       </a>
-      <br><b>Ubuntu</b>
+      <br><b>Burp Suite</b>
     </td>
     <td align="center" width="100">
-      <a href="https://git-scm.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/git/8B8B8B" width="48" height="48" alt="Git" />
+      <a href="https://ghidra-sre.org" target="_blank" rel="noreferrer">
+        <img src="https://api.iconify.design/devicon-plain/ghidra.svg?color=%238B8B8B" width="48" height="48" alt="Ghidra" />
       </a>
-      <br><b>Git</b>
+      <br><b>Ghidra</b>
     </td>
     <td align="center" width="100">
-      <a href="https://github.com" target="_blank" rel="noreferrer">
-        <img src="https://cdn.simpleicons.org/github/8B8B8B" width="48" height="48" alt="GitHub" />
+      <a href="https://www.wireshark.org" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/wireshark/8B8B8B" width="48" height="48" alt="Wireshark" />
       </a>
-      <br><b>GitHub</b>
+      <br><b>Wireshark</b>
+    </td>
+    <td align="center" width="100">
+      <a href="https://www.linux.org" target="_blank" rel="noreferrer">
+        <img src="https://cdn.simpleicons.org/linux/8B8B8B" width="48" height="48" alt="Linux" />
+      </a>
+      <br><b>Linux</b>
     </td>
   </tr>
 </table>
